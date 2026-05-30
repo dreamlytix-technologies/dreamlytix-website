@@ -420,9 +420,9 @@ const serviceSchema = {
 const softwareAppSchema = {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  name: "Dreamlytix Management Software",
-  applicationCategory: "BusinessApplication",
-  operatingSystem: "Web, Android",
+  name: "Dreamlytix School",
+  applicationCategory: "EducationApplication",
+  operatingSystem: "Android, iOS, Web",
   offers: {
     "@type": "Offer",
     price: "0",
@@ -437,7 +437,17 @@ const softwareAppSchema = {
     worstRating: "1",
   },
   description:
-    "Cloud-based management software with custom admin panels, billing, attendance tracking, reporting & mobile apps for businesses and institutions in India.",
+    "Cloud-based school management platform with attendance tracking, exam management, notices, bus tracking, and a white-label parent app — built for schools and institutions in India.",
+  featureList: [
+    "Attendance tracking",
+    "Bus tracking",
+    "Exams and results",
+    "Notices and announcements",
+    "Teacher and staff management",
+    "Student and parent management",
+    "Daily tasks and homework",
+    "Achievements tracking",
+  ],
   url: siteUrl,
   provider: {
     "@id": `${siteUrl}/#organization`,
