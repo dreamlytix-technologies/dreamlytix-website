@@ -22,12 +22,14 @@ const Header = () => {
   }, []);
 
   const navLinks = [
-    { href: "#implementation", label: "About", isContact: false },
-    { href: "#services", label: "Services", isContact: false },
-    { href: "#portfolio", label: "Projects", isContact: false },
-    { href: "#tools", label: "Tools", isContact: false },
-    { href: "#faq", label: "FAQs", isContact: false },
-    { href: "#contact", label: "Get in Quote", isContact: true },
+    { href: "#school-product", label: "Product", isContact: false, mobileOnly: false },
+    { href: "#implementation", label: "About", isContact: false, mobileOnly: false },
+    { href: "#solutions", label: "Solutions", isContact: false, mobileOnly: false },
+    { href: "#services", label: "Services", isContact: false, mobileOnly: false },
+    { href: "#portfolio", label: "Projects", isContact: false, mobileOnly: false },
+    { href: "#tools", label: "Tools", isContact: false, mobileOnly: true },
+    { href: "#faq", label: "FAQs", isContact: false, mobileOnly: false },
+    { href: "#contact", label: "Get in Quote", isContact: true, mobileOnly: false },
   ].map((link) => ({
     ...link,
     href: isHomePage ? link.href : `/${link.href}`,
@@ -61,8 +63,8 @@ const Header = () => {
           </Link>
 
           {/* Desktop Navigation */}
-          <ul className="hidden md:flex items-center space-x-8 text-sm font-semibold">
-            {navLinks.map((link) => (
+          <ul className="hidden md:flex items-center space-x-6 text-sm font-semibold">
+            {navLinks.filter((link) => !link.mobileOnly).map((link) => (
               <li key={link.href}>
                 {link.isContact ? (
                   <a
