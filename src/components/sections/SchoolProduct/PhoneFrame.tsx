@@ -21,7 +21,7 @@ export default function PhoneFrame({ src, alt }: PhoneFrameProps) {
             src={src}
             alt={alt}
             fill
-            sizes="(max-width: 768px) 240px, 300px"
+            sizes="(max-width: 639px) 240px, (max-width: 767px) 260px, (max-width: 1023px) 280px, 300px"
             className="object-cover"
             priority
           />
