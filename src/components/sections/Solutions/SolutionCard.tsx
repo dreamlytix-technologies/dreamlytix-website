@@ -19,7 +19,7 @@ export default function SolutionCard({ solution, index }: SolutionCardProps) {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-50px" }}
       transition={{ duration: 0.45, delay: index * 0.05 }}
-      className={`group relative flex flex-col overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-7 backdrop-blur-sm transition-all duration-300 hover:scale-[1.02] hover:bg-white/[0.07] ${isHero ? "lg:col-span-2" : ""}`}
+      className={`group relative flex flex-col overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-7 backdrop-blur-sm transition-all duration-300 hover:scale-[1.02] hover:bg-white/[0.07] ${isHero ? "md:col-span-2 lg:col-span-2" : ""}`}
     >
       <div
         className={`pointer-events-none absolute -bottom-16 -right-16 h-48 w-48 rounded-full bg-linear-to-br ${solution.gradient} opacity-10 blur-3xl transition-opacity duration-500 group-hover:opacity-25`}
