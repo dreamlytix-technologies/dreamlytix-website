@@ -2,6 +2,7 @@ import dynamic from "next/dynamic";
 import Hero from "@/components/sections/Hero/Hero";
 import Services from "@/components/sections/Services/Services";
 import Implementation from "@/components/sections/Implementation/Implementation";
+import SchoolProduct from "@/components/sections/SchoolProduct/SchoolProduct";
 import WhatsAppButton from "@/components/ui/WhatsAppButton";
 
 const Portfolio = dynamic(
@@ -20,6 +21,7 @@ export default function Home() {
   return (
     <>
       <Hero />
+      <SchoolProduct />
       <Implementation />
       <Services />
       <Portfolio />
