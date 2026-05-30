@@ -78,7 +78,7 @@ function ProgressRing() {
         strokeWidth="6"
         fill="none"
       />
-      <circle
+      <m.circle
         cx="50"
         cy="50"
         r="40"
@@ -87,7 +87,10 @@ function ProgressRing() {
         strokeLinecap="round"
         fill="none"
         strokeDasharray="251.2"
-        strokeDashoffset="50"
+        initial={{ strokeDashoffset: 251.2 }}
+        whileInView={{ strokeDashoffset: 50 }}
+        viewport={{ once: true }}
+        transition={{ duration: 1.2, ease: "easeOut", delay: 0.3 }}
         transform="rotate(-90 50 50)"
       />
       <text
