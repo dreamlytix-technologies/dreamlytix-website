@@ -3,6 +3,7 @@ import Hero from "@/components/sections/Hero/Hero";
 import Services from "@/components/sections/Services/Services";
 import Implementation from "@/components/sections/Implementation/Implementation";
 import SchoolProduct from "@/components/sections/SchoolProduct/SchoolProduct";
+import Solutions from "@/components/sections/Solutions/Solutions";
 import WhatsAppButton from "@/components/ui/WhatsAppButton";
 
 const Portfolio = dynamic(
@@ -23,6 +24,7 @@ export default function Home() {
       <Hero />
       <SchoolProduct />
       <Implementation />
+      <Solutions />
       <Services />
       <Portfolio />
       <TechStack />
