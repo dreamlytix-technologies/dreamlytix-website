@@ -157,7 +157,13 @@ export default function SchoolProduct() {
 
         {/* Band D — Stats + repeat CTA */}
         <div className="mt-20">
-          <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
+          <m.div
+            initial={{ opacity: 0, y: 16 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5 }}
+            className="grid grid-cols-2 gap-4 md:grid-cols-4"
+          >
             {stats.map((s) => (
               <div
                 key={s.label}
@@ -173,7 +179,7 @@ export default function SchoolProduct() {
                 <div className="mt-1 text-xs text-white/40">{s.label}</div>
               </div>
             ))}
-          </div>
+          </m.div>
 
           <m.div
             initial={{ opacity: 0, y: 16 }}
