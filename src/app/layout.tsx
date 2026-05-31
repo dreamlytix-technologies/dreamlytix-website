@@ -11,7 +11,6 @@ const spaceGrotesk = Space_Grotesk({
   display: "swap",
 });
 
-
 const siteUrl = "https://dreamlytix.com";
 
 export const metadata: Metadata = {
@@ -41,6 +40,10 @@ export const metadata: Metadata = {
     "student management system",
     "fee management software",
     "attendance tracking system",
+    "school management software India",
+    "admin panel development company",
+    "custom software development company",
+    "website development company in Kolkata",
     "admin dashboard development",
     "Android app development India",
     "React Next.js development",
@@ -58,9 +61,35 @@ export const metadata: Metadata = {
     "best software company India",
     "affordable web development India",
     "startup software development",
+    "Supratim Das",
+    "supimione",
+    "lytix",
+    "Dreamlytix Technologies",
+    "Dreams",
+    "Dreamlytix founder Supratim Das",
+    "kidlytix",
+    "Supratim Das software engineer",
+    "Supratim Das founder",
+    "Dreamlytix founder",
+    "Supratim Das Dreamlytix",
+    "custom software development services India",
+    "software development for startups",
+    "AI development company India",
+    "machine learning development India",
+    "EdTech software India",
+    "web app vs mobile app for startup",
+    "startup website development India",
+    "AI विकास कंपनी इंडिया",
+    "वेबसाइट डेवलपमेंट कंपनी इंडिया",
+    "स्टार्टअप्स के लिए सॉफ्टवेयर डेवलपमेंट",
+    "कस्टम सॉफ्टवेयर डेवलपमेंट",
+    "स्कूल मैनेजमेंट सॉफ्टवेयर",
   ],
-  authors: [{ name: "Dreamlytix", url: siteUrl }],
-  creator: "Dreamlytix",
+  authors: [
+    { name: "Supratim Das", url: siteUrl },
+    { name: "Dreamlytix", url: siteUrl },
+  ],
+  creator: "Supratim Das",
   publisher: "Dreamlytix",
   category: "Technology",
   formatDetection: {
@@ -89,10 +118,11 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Dreamlytix - Website, Admin Panel & App Development India",
-    description: "Custom websites, admin panels & mobile apps for businesses and institutions. Trusted by 150+ clients. You Dream, We Build.",
+    description:
+      "Custom websites, admin panels & mobile apps for businesses and institutions. Trusted by 150+ clients. You Dream, We Build.",
     images: ["/images/og-image.png"],
-    creator: "@dreamlytix",
-    site: "@dreamlytix",
+    creator: "@hustle_with_supratim",
+    site: "@hustle_with_supratim",
   },
   robots: {
     index: true,
@@ -128,7 +158,11 @@ const organizationSchema = {
   "@type": "Organization",
   "@id": `${siteUrl}/#organization`,
   name: "Dreamlytix",
-  alternateName: ["Dreamlytix Technologies", "Dreamlytix Software", "Dreamlytix India"],
+  alternateName: [
+    "Dreamlytix Technologies",
+    "Dreamlytix Software",
+    "Dreamlytix India",
+  ],
   legalName: "Dreamlytix",
   url: siteUrl,
   logo: {
@@ -144,7 +178,7 @@ const organizationSchema = {
     streetAddress: "Gangin",
     addressLocality: "Murshidabad",
     addressRegion: "West Bengal",
-    postalCode: "742149",
+    postalCode: "742223",
     addressCountry: "IN",
   },
   contactPoint: [
@@ -152,7 +186,7 @@ const organizationSchema = {
       "@type": "ContactPoint",
       telephone: "+91-9933606242",
       contactType: "customer service",
-      email: "contact@dreamlytix.com",
+      email: "info@dreamlytix.com",
       availableLanguage: ["English", "Hindi", "Bengali"],
       areaServed: "IN",
     },
@@ -160,15 +194,20 @@ const organizationSchema = {
       "@type": "ContactPoint",
       telephone: "+91-9933606242",
       contactType: "sales",
-      email: "contact@dreamlytix.com",
+      email: "info@dreamlytix.com",
       availableLanguage: ["English", "Hindi", "Bengali"],
       areaServed: "IN",
     },
   ],
-  sameAs: ["https://twitter.com/dreamlytix", "https://www.linkedin.com/company/dreamlytix", "https://www.instagram.com/dreamlytix", "https://github.com/dreamlytix"],
+  sameAs: [
+    "https://github.com/dreamlytix-technologies",
+    "https://www.linkedin.com/company/dreamlytix-technologies",
+    "https://x.com/hustle_with_supratim",
+    "https://www.youtube.com/@hustle_with_supratim",
+    "https://www.instagram.com/hustle_with_supratim",
+  ],
   founder: {
-    "@type": "Person",
-    name: "Dreamlytix Team",
+    "@id": `${siteUrl}/#supimione`,
   },
   foundingDate: "2020",
   slogan: "You Dream, We Build",
@@ -177,7 +216,15 @@ const organizationSchema = {
     minValue: 5,
     maxValue: 20,
   },
-  knowsAbout: ["Website Development", "Admin Panel Development", "Mobile App Development", "Business Management Software", "Custom Software Development", "SaaS Development", "Web Applications"],
+  knowsAbout: [
+    "Website Development",
+    "Admin Panel Development",
+    "Mobile App Development",
+    "Business Management Software",
+    "Custom Software Development",
+    "SaaS Development",
+    "Web Applications",
+  ],
 };
 
 const localBusinessSchema = {
@@ -189,20 +236,21 @@ const localBusinessSchema = {
   image: `${siteUrl}/images/hero-logo.png`,
   url: siteUrl,
   telephone: "+91-9933606242",
-  email: "contact@dreamlytix.com",
-  hasMap: "https://maps.google.com/?q=Dreamlytix+Gangin+Murshidabad+West+Bengal+742149",
+  email: "info@dreamlytix.com",
+  hasMap:
+    "https://maps.google.com/?q=Dreamlytix+Gangin+Murshidabad+West+Bengal+742149",
   address: {
     "@type": "PostalAddress",
     streetAddress: "Gangin",
     addressLocality: "Murshidabad",
     addressRegion: "West Bengal",
-    postalCode: "742149",
+    postalCode: "742223",
     addressCountry: "IN",
   },
   geo: {
     "@type": "GeoCoordinates",
-    latitude: 24.1756,
-    longitude: 88.2667,
+    latitude: 24.526958267711123,
+    longitude: 88.05736336257297,
   },
   openingHoursSpecification: [
     {
@@ -230,7 +278,48 @@ const localBusinessSchema = {
     "@type": "Country",
     name: "India",
   },
-  serviceType: ["Website Development", "Admin Panel Development", "Mobile App Development", "Custom Software Development", "Business Management Software", "SaaS Development"],
+  serviceType: [
+    "Website Development",
+    "Admin Panel Development",
+    "Mobile App Development",
+    "Custom Software Development",
+    "Business Management Software",
+    "SaaS Development",
+  ],
+};
+
+const personSchema = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": `${siteUrl}/#supimione`,
+  name: "Supratim Das",
+  alternateName: ["supimione", "Supratim"],
+  url: siteUrl,
+  jobTitle: "Founder & CEO",
+  worksFor: {
+    "@id": `${siteUrl}/#organization`,
+  },
+  description:
+    "Founder of Dreamlytix. Software engineer with 8+ years of experience building web, mobile, and SaaS products.",
+  knowsAbout: [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Node.js",
+    "Mobile App Development",
+    "SaaS Development",
+    "AI Automation",
+    "School Management Software",
+    "Custom Software Development",
+  ],
+  sameAs: [
+    "https://supimione.com",
+    "https://github.com/supimione",
+    "https://www.linkedin.com/in/supimione",
+    "https://x.com/hustle_with_supratim",
+    "https://www.youtube.com/@hustle_with_supratim",
+    "https://www.instagram.com/hustle_with_supratim",
+  ],
 };
 
 const websiteSchema = {
@@ -240,7 +329,8 @@ const websiteSchema = {
   name: "Dreamlytix",
   alternateName: "Dreamlytix Technologies",
   url: siteUrl,
-  description: "Dreamlytix is a software development company in India offering custom websites, admin panels, and mobile apps for businesses and institutions.",
+  description:
+    "Dreamlytix is a software development company in India offering custom websites, admin panels, and mobile apps for businesses and institutions.",
   publisher: {
     "@id": `${siteUrl}/#organization`,
   },
@@ -259,10 +349,12 @@ const siteNavigationSchema = {
   "@context": "https://schema.org",
   "@type": "SiteNavigationElement",
   name: [
-    "About Us",
+    "About",
+    "Solutions",
+    "Product",
     "Services",
-    "Portfolio",
-    "Reviews",
+    "Projects",
+    "Technologies",
     "FAQs",
     "Contact",
     "Privacy Policy",
@@ -270,9 +362,11 @@ const siteNavigationSchema = {
   ],
   url: [
     `${siteUrl}/#implementation`,
+    `${siteUrl}/#solutions`,
+    `${siteUrl}/#school-product`,
     `${siteUrl}/#services`,
     `${siteUrl}/#portfolio`,
-    `${siteUrl}/#testimonials`,
+    `${siteUrl}/#tools`,
     `${siteUrl}/#faq`,
     `${siteUrl}/#contact`,
     `${siteUrl}/privacy-policy`,
@@ -364,7 +458,8 @@ const serviceSchema = {
       "@type": "Service",
       position: 1,
       name: "Custom Website Development",
-      description: "Modern, responsive websites with photo galleries, news/events sections, team pages, and complete content management for businesses and institutions.",
+      description:
+        "Modern, responsive websites with photo galleries, news/events sections, team pages, and complete content management for businesses and institutions.",
       provider: { "@id": `${siteUrl}/#organization` },
       areaServed: "India",
       serviceType: "Website Development",
@@ -373,7 +468,8 @@ const serviceSchema = {
       "@type": "Service",
       position: 2,
       name: "Admin Panel Development",
-      description: "Comprehensive web-based admin panels for managing clients, users, attendance, billing, reports, and operations from one powerful dashboard.",
+      description:
+        "Comprehensive web-based admin panels for managing clients, users, attendance, billing, reports, and operations from one powerful dashboard.",
       provider: { "@id": `${siteUrl}/#organization` },
       areaServed: "India",
       serviceType: "Admin Panel Development",
@@ -382,7 +478,8 @@ const serviceSchema = {
       "@type": "Service",
       position: 3,
       name: "Mobile App Development",
-      description: "Dedicated Android apps for end-users with real-time access to updates, billing, attendance, communications, and push notifications.",
+      description:
+        "Dedicated Android apps for end-users with real-time access to updates, billing, attendance, communications, and push notifications.",
       provider: { "@id": `${siteUrl}/#organization` },
       areaServed: "India",
       serviceType: "Mobile App Development",
@@ -391,7 +488,8 @@ const serviceSchema = {
       "@type": "Service",
       position: 4,
       name: "Business Management Software",
-      description: "Complete business management system with client management, billing, scheduling, reports, and team communication apps.",
+      description:
+        "Complete business management system with client management, billing, scheduling, reports, and team communication apps.",
       provider: { "@id": `${siteUrl}/#organization` },
       areaServed: "India",
       serviceType: "Software Development",
@@ -400,7 +498,8 @@ const serviceSchema = {
       "@type": "Service",
       position: 5,
       name: "Custom Software Development",
-      description: "Tailored software solutions including CRM, ERP, SaaS platforms, and business automation tools built with modern tech stack.",
+      description:
+        "Tailored software solutions including CRM, ERP, SaaS platforms, and business automation tools built with modern tech stack.",
       provider: { "@id": `${siteUrl}/#organization` },
       areaServed: "India",
       serviceType: "Software Development",
@@ -409,7 +508,8 @@ const serviceSchema = {
       "@type": "Service",
       position: 6,
       name: "UI/UX Design & Branding",
-      description: "User-centric interface design, branding, and digital identity solutions that create lasting impressions and drive engagement.",
+      description:
+        "User-centric interface design, branding, and digital identity solutions that create lasting impressions and drive engagement.",
       provider: { "@id": `${siteUrl}/#organization` },
       areaServed: "India",
       serviceType: "Design",
@@ -479,7 +579,10 @@ export default function RootLayout({
         <meta name="theme-color" content="#2563eb" />
         <meta name="mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-capable" content="yes" />
-        <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+        <meta
+          name="apple-mobile-web-app-status-bar-style"
+          content="black-translucent"
+        />
         <meta name="apple-mobile-web-app-title" content="Dreamlytix" />
         <script
           type="application/ld+json"
@@ -493,26 +596,62 @@ export default function RootLayout({
             __html: JSON.stringify(localBusinessSchema),
           }}
         />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareAppSchema) }} />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(softwareAppSchema),
+          }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(personSchema),
+          }}
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify(breadcrumbSchema),
           }}
         />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(siteNavigationSchema) }} />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(siteNavigationSchema),
+          }}
+        />
       </head>
-      <body suppressHydrationWarning className={`${spaceGrotesk.variable} font-sans antialiased flex flex-col overflow-x-hidden`}>
-        <a href="#main-content" className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2 focus:bg-blue-600 focus:text-white focus:rounded-lg focus:text-sm focus:font-semibold">
+      <body
+        suppressHydrationWarning
+        className={`${spaceGrotesk.variable} font-sans antialiased flex flex-col overflow-x-hidden`}
+      >
+        <a
+          href="#main-content"
+          className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2 focus:bg-blue-600 focus:text-white focus:rounded-lg focus:text-sm focus:font-semibold"
+        >
           Skip to content
         </a>
         <MotionProvider>
           <Header />
-          <main id="main-content" className="flex-1">{children}</main>
+          <main id="main-content" className="flex-1">
+            {children}
+          </main>
         </MotionProvider>
       </body>
     </html>
