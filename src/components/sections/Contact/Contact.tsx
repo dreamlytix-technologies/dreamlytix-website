@@ -57,7 +57,7 @@ const socialLinks = [
   },
   {
     label: "Instagram",
-    href: "https://www.instagram.com/dreamlytix_technologies/",
+    href: "https://www.instagram.com/hustle_with_supratim/",
     icon: (
       <svg
         className="w-4 h-4"
@@ -69,16 +69,34 @@ const socialLinks = [
       </svg>
     ),
   },
-];
-
-const footerLinks = [
-  { href: "#implementation", label: "About" },
-  { href: "#services", label: "Services" },
-  { href: "#portfolio", label: "Projects" },
-  { href: "#tools", label: "Tools" },
-  { href: "#faq", label: "FAQs" },
-  { href: "/privacy-policy", label: "Privacy" },
-  { href: "/terms-and-conditions", label: "Terms" },
+  {
+    label: "YouTube",
+    href: "https://www.youtube.com/@hustle_with_supratim",
+    icon: (
+      <svg
+        className="w-4 h-4"
+        fill="currentColor"
+        viewBox="0 0 24 24"
+        aria-hidden="true"
+      >
+        <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+      </svg>
+    ),
+  },
+  {
+    label: "Twitter",
+    href: "https://x.com/hustle_with_supratim",
+    icon: (
+      <svg
+        className="w-4 h-4"
+        fill="currentColor"
+        viewBox="0 0 24 24"
+        aria-hidden="true"
+      >
+        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+      </svg>
+    ),
+  },
 ];
 
 export default function Contact() {
@@ -168,8 +186,8 @@ export default function Contact() {
               </span>
 
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-5 leading-tight">
-                Let&apos;s build your{" "}
-                <span className="gradient-text">next project</span>
+                Let&apos;s build it{" "}
+                <span className="gradient-text"> together</span>
               </h2>
 
               <p className="text-gray-500 text-[15px] leading-relaxed mb-10 max-w-md">
@@ -208,10 +226,26 @@ export default function Contact() {
                       Email
                     </p>
                     <p className="text-gray-300 text-sm font-medium group-hover:text-white transition-colors">
-                      info@dreamlytix.com
+                      info@dreamlytix.com / founder@dreamlytix.com
                     </p>
                   </div>
                 </a>
+
+                {/* Social icons */}
+                <div className="flex items-center gap-2 pt-2">
+                  {socialLinks.map((social) => (
+                    <a
+                      key={social.label}
+                      href={social.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={social.label}
+                      className="w-10 h-10 rounded-full border border-gray-800 flex items-center justify-center text-gray-500 hover:text-white hover:border-gray-600 transition-all duration-300"
+                    >
+                      {social.icon}
+                    </a>
+                  ))}
+                </div>
               </div>
             </div>
 
@@ -442,68 +476,65 @@ export default function Contact() {
           </div>
         </div>
 
-        {/* ── Footer ── */}
+        {/* ── Footer bottom: logo (left) + copyright + Available indicator (right) ── */}
         <div className="h-px bg-gray-800/60" />
 
-        <div className="py-10 flex flex-col md:flex-row md:items-center md:justify-between gap-8">
-          {/* Logo */}
-          <Link href="/" className="flex items-center -ml-3">
+        <div className="py-4 grid grid-cols-1 sm:grid-cols-3 items-center gap-6">
+          {/* Left: Logo + tagline (matches Header logo style) */}
+          <Link
+            href="/"
+            className="flex items-center -ml-3 justify-self-center sm:justify-self-start"
+          >
             <Image
               src="/images/hero-logo.png"
               alt="Dreamlytix Logo"
-              width={48}
-              height={48}
-              className="-mr-2"
+              width={72}
+              height={64}
+              className="-mr-3"
             />
-            <div className="text-xl font-bold">
-              <span className="text-white">Dream</span>
-              <span className="gradient-text-primary">lytix</span>
+            <div className="flex flex-col leading-tight">
+              <div className="text-xl sm:text-2xl font-bold">
+                <span className="text-white">Dream</span>
+                <span className="gradient-text-primary">lytix</span>
+              </div>
+              <span className="text-xs text-center text-gray-500 tracking-wide">
+                You Dream, We Build.
+              </span>
             </div>
           </Link>
 
-          {/* Links */}
-          <nav className="flex flex-wrap items-center gap-x-6 gap-y-2">
-            {footerLinks.map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                className="text-gray-600 text-sm hover:text-white transition-colors duration-200"
-              >
-                {link.label}
-              </Link>
-            ))}
-          </nav>
-
-          {/* Socials */}
-          <div className="flex items-center gap-2">
-            {socialLinks.map((social) => (
-              <a
-                key={social.label}
-                href={social.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={social.label}
-                className="w-9 h-9 rounded-full border border-gray-800 flex items-center justify-center text-gray-600 hover:text-white hover:border-gray-600 transition-all duration-300"
-              >
-                {social.icon}
-              </a>
-            ))}
-          </div>
-        </div>
-
-        {/* Copyright */}
-        <div className="h-px bg-gray-800/40" />
-        <div className="py-6 flex flex-col sm:flex-row items-center justify-between gap-3">
-          <p className="text-gray-700 text-xs">
-            © {currentYear} Dreamlytix. All rights reserved.
-          </p>
-          <div className="flex items-center gap-1.5">
-            <span className="relative flex h-2 w-2">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
-              <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
+          <div className="flex items-center gap-3 text-xs text-gray-600 justify-self-center">
+            <Link
+              href="/privacy-policy"
+              className="hover:text-white transition-colors"
+            >
+              Privacy Policy
+            </Link>
+            <span className="text-gray-800" aria-hidden="true">
+              ·
             </span>
+            <Link
+              href="/terms-and-conditions"
+              className="hover:text-white transition-colors"
+            >
+              Terms & Conditions
+            </Link>
+          </div>
+
+          {/* Right group: Available indicator + legal links */}
+          <div className="flex flex-col items-center sm:items-end gap-1.5 justify-self-center sm:justify-self-end">
+            <div className="flex items-center gap-1.5">
+              <span className="relative flex h-2 w-2">
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
+                <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
+              </span>
+              <span className="text-gray-600 text-xs">
+                Available for projects
+              </span>
+            </div>
+
             <span className="text-gray-600 text-xs">
-              Available for projects
+              © {currentYear} Dreamlytix. All rights reserved.
             </span>
           </div>
         </div>
