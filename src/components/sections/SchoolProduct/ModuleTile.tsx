@@ -9,9 +9,9 @@ type ModuleTileProps = {
 };
 
 const sizeClasses: Record<Module["size"], string> = {
-  large: "md:col-span-2 lg:col-span-2 lg:row-span-2",
-  medium: "md:col-span-2 lg:col-span-2 lg:row-span-1",
-  standard: "md:col-span-1 lg:col-span-1 lg:row-span-1",
+  large: "md:col-span-1 lg:col-span-3 lg:row-span-2",
+  medium: "md:col-span-1 lg:col-span-2 lg:row-span-1",
+  standard: "md:col-span-1 lg:col-span-2 lg:row-span-1",
 };
 
 export default function ModuleTile({ module, index }: ModuleTileProps) {

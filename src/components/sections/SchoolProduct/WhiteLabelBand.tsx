@@ -28,8 +28,8 @@ export default function WhiteLabelBand() {
             Every school gets their own branded app
           </h3>
           <p className="mt-3 leading-relaxed text-white/60">
-            Logo, colors, school name — we configure the entire app to feel
-            like your institution&apos;s own product. Parents download{" "}
+            Logo, colors, school name — we configure the entire app to feel like
+            your institution&apos;s own product. Teachers/Parents download{" "}
             <em>your</em> school&apos;s app from Play Store and App Store.
           </p>
         </div>

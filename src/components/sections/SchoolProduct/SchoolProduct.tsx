@@ -64,7 +64,7 @@ export default function SchoolProduct() {
               </span>{" "}
               from one app
             </h2>
-            <p className="mt-5 max-w-xl text-base leading-relaxed text-white/60 md:text-lg">
+            <p className="mt-5 max-w-xl text-base leading-relaxed text-white/60 md:text-base">
               Dreamlytix School is a white-label management platform that puts
               attendance, exams, notices, and bus tracking in every
               parent&apos;s pocket. Live and serving institutions today.
@@ -108,7 +108,7 @@ export default function SchoolProduct() {
           >
             <div className="animate-float">
               <PhoneFrame
-                src="/images/school-product/login.png"
+                src="/images/school-product/kidlytix.png"
                 alt="Dreamlytix School mobile app login screen"
               />
             </div>
@@ -116,10 +116,7 @@ export default function SchoolProduct() {
         </div>
 
         {/* Band B — Bento module grid */}
-        <div
-          id="school-product-modules"
-          className="mt-24 scroll-mt-24"
-        >
+        <div id="school-product-modules" className="mt-24 scroll-mt-24">
           <m.div
             initial={{ opacity: 0, y: 16 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -139,14 +136,14 @@ export default function SchoolProduct() {
             </p>
           </m.div>
 
-          <div className="grid grid-flow-row-dense auto-rows-[160px] grid-cols-1 gap-4 md:grid-cols-2 lg:auto-rows-[180px] lg:grid-cols-4">
+          <div className="grid grid-flow-row-dense auto-rows-[160px] grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-6">
             {modules.map((mod, i) => (
               <ModuleTile key={mod.id} module={mod} index={i} />
             ))}
           </div>
 
           <p className="mt-6 text-center text-xs text-white/40">
-            Notifications · User Management · …and more in the platform
+            Notifications · User Management and more in the platform
           </p>
         </div>
 
@@ -198,12 +195,6 @@ export default function SchoolProduct() {
               >
                 Book a Demo
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
-              </a>
-              <a
-                href="#contact"
-                className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-6 py-3 text-sm font-semibold text-white/90 backdrop-blur-sm transition-all hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/40"
-              >
-                Talk to Sales
               </a>
             </div>
           </m.div>

@@ -9,7 +9,7 @@ type PhoneFrameProps = {
 
 export default function PhoneFrame({ src, alt }: PhoneFrameProps) {
   return (
-    <div className="relative mx-auto w-[240px] sm:w-[260px] md:w-[280px] lg:w-[300px]">
+    <div className="relative mx-auto w-[240px] sm:w-[260px] md:w-[280px] lg:w-[280px]">
       {/* Outer frame */}
       <div className="relative rounded-[2.75rem] bg-zinc-900 p-2 shadow-2xl ring-1 ring-white/10">
         {/* Inner bezel */}
