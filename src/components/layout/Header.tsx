@@ -22,9 +22,9 @@ const Header = () => {
   }, []);
 
   const navLinks = [
-    { href: "#school-product", label: "Product", isContact: false, mobileOnly: false },
     { href: "#implementation", label: "About", isContact: false, mobileOnly: false },
     { href: "#solutions", label: "Solutions", isContact: false, mobileOnly: false },
+    { href: "#school-product", label: "Product", isContact: false, mobileOnly: false },
     { href: "#services", label: "Services", isContact: false, mobileOnly: false },
     { href: "#portfolio", label: "Projects", isContact: false, mobileOnly: false },
     { href: "#tools", label: "Tools", isContact: false, mobileOnly: true },
