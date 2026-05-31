@@ -155,10 +155,10 @@ export default function TechStack() {
           <div className="absolute inset-0 flex items-center justify-center">
             <div className="w-28 h-28 sm:w-36 sm:h-36 rounded-full bg-gradient-to-br from-gray-800 to-gray-900 border border-gray-700/50 flex items-center justify-center shadow-2xl shadow-blue-500/10">
               <div className="text-center">
-                <span className="text-lg sm:text-2xl font-bold text-white">
+                <span className="text-base sm:text-xl font-bold text-white">
                   Dream
                 </span>
-                <span className="text-lg sm:text-2xl font-bold gradient-text-primary">
+                <span className="text-base sm:text-xl font-bold gradient-text-primary">
                   lytix
                 </span>
               </div>

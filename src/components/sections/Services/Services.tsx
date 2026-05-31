@@ -222,17 +222,17 @@ export default function Services() {
               >
                 {platform.label}
               </h3>
-              <p className="text-white/60 text-sm leading-relaxed mb-8 relative z-10">
+              <p className="text-white/60 text-sm leading-relaxed mb-2 relative z-10">
                 {platform.description}
               </p>
 
-              <a
+              {/* <a
                 href="#contact"
                 className={`inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-semibold text-white bg-linear-to-r ${platform.gradient} hover:shadow-lg hover:scale-105 active:scale-100 transition-all duration-300 relative z-10`}
               >
                 Get Started
                 <ArrowRight className="w-4 h-4" />
-              </a>
+              </a> */}
             </div>
 
             {/* Right: Feature List */}
@@ -273,7 +273,7 @@ export default function Services() {
           className="mt-20 grid grid-cols-2 md:grid-cols-4 gap-4"
         >
           {[
-            { value: "10+", label: "Websites Digitized", icon: Globe },
+            { value: "12+", label: "Websites Digitized", icon: Globe },
             { value: "6", label: "Core Modules", icon: Sparkles },
             { value: "99.9%", label: "Uptime Guaranteed", icon: Zap },
             { value: "24/7", label: "Support Available", icon: CheckCircle2 },

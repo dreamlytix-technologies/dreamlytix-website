@@ -37,11 +37,11 @@ export default function Solutions() {
             <span className="bg-linear-to-r from-violet-400 via-fuchsia-400 to-blue-400 bg-clip-text text-transparent">
               practices
             </span>
-            , built for the next 5 years
+            , One purpose.
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-sm text-white/55 md:text-base">
-            What we build for founders, enterprises, and institutions — from
-            2026 to 2030.
+            Building digital products, intelligent systems, and transformative
+            experiences for founders, enterprises, and institutions.
           </p>
         </m.div>
 
@@ -56,7 +56,7 @@ export default function Solutions() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5, delay: 0.2 }}
-          className="mx-auto mt-14 max-w-3xl text-center text-base font-medium leading-relaxed text-white/70 md:text-lg"
+          className="mx-auto mt-14 max-w-4xl text-center text-base font-medium leading-relaxed text-white/70 md:text-lg"
         >
           Dreamlytix builds modern SaaS platforms, enterprise applications,
           mobile apps, AI-powered solutions, and education technology products

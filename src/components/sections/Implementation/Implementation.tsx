@@ -8,22 +8,21 @@ import {
   ShieldCheck,
   Zap,
   Globe,
-  Laptop,
-  Award,
+  Monitor,
 } from "lucide-react";
 
 const stats = [
   {
     label: "Websites Digitized",
-    value: "10+",
+    value: "12+",
     icon: Globe,
     color: "text-blue-500",
     bg: "bg-blue-100",
   },
   {
-    label: "Custom Projects",
-    value: "5+",
-    icon: Laptop,
+    label: "Technologies",
+    value: "15+",
+    icon: Monitor,
     color: "text-emerald-500",
     bg: "bg-emerald-100",
   },
@@ -148,7 +147,7 @@ const AboutUs = () => {
                 <div className="bg-white rounded-3xl p-6 shadow-xl shadow-blue-900/5 border border-gray-100 h-64 relative overflow-hidden group">
                   <div className="absolute inset-0 bg-linear-to-br from-blue-500/5 to-cyan-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                   <div className="w-12 h-12 rounded-2xl bg-blue-50 flex items-center justify-center mb-4">
-                    <Laptop className="w-6 h-6 text-blue-600" />
+                    <Monitor className="w-6 h-6 text-blue-600" />
                   </div>
                   <h3 className="text-xl font-bold text-gray-900 mb-2">
                     Custom Built
