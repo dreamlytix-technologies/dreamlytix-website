@@ -8,10 +8,10 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 npm run dev          # Start dev server (uses --webpack flag)
 npm run build        # Production build (uses --webpack flag)
 npm run start        # Start production server
-npm run lint         # Run ESLint (flat config, ESLint 9)
+npm run lint         # Run ESLint (flat config, ESLint 9 — invokes `eslint` directly, not `next lint`)
 ```
 
-CI runs `npx next lint` then `npx next build` on Node.js 20.
+CI (`.github/workflows/ci.yml`) runs `npm run lint` then `npx next build` on Node.js 20, triggered on push/PR to `main`.
 
 ## Environment Variables
 
@@ -28,13 +28,13 @@ This is a **Next.js 16 App Router** marketing website for Dreamlytix (school man
 ### Source Layout
 
 - `src/app/` — App Router pages, layouts, API routes, SEO files (robots.ts, sitemap.ts, opengraph-image.tsx)
-- `src/components/sections/` — Page sections, each in its own folder (Hero, Services, Implementation, Portfolio, Testimonials, FAQ, Contact)
+- `src/components/sections/` — Page sections, each in its own folder (Hero, Services, Implementation, Portfolio, TechStack, Testimonials, FAQ, Contact)
 - `src/components/layout/` — Header and Footer
 - `src/components/ui/` — Shared UI components (AnimatedBackground, MotionProvider, WhatsAppButton)
 
 ### Page Structure
 
-The home page (`src/app/page.tsx`) composes all section components. Hero, Implementation, and Services are statically imported; Portfolio, Testimonials, FAQ, and Contact use `next/dynamic` for code splitting.
+The home page (`src/app/page.tsx`) composes all section components. Hero, Implementation, and Services are statically imported; Portfolio, TechStack, Testimonials, FAQ, and Contact use `next/dynamic` for code splitting. `<Testimonials />` is currently commented out in the page.
 
 Additional pages: `/privacy-policy`, `/terms-and-conditions`.
 
@@ -64,5 +64,5 @@ Comprehensive security headers (CSP, HSTS, X-Frame-Options, etc.) are configured
 
 ## Git Conventions
 
-- Branch: `dev-development` is the main development branch
+- Branch: `main` is the integration branch — CI builds/lints run on push and PR to `main`.
 - Commit messages follow conventional commits format: `feat:`, `fix:`, `chore:`, `refactor:`

@@ -56,7 +56,7 @@ Anchor: `#school-product`. Four vertical bands.
 - Two-column layout (desktop 7/5, mobile stacks copy-first then phone).
 - **Left:**
   - Pill badge: `✦ Our Flagship Product` (glass-dark).
-  - H2: *"Run your entire school from one app"* — the word **"school"** rendered as gradient text (emerald → teal → cyan).
+  - H2: _"Run your entire school from one app"_ — the word **"school"** rendered as gradient text (emerald → teal → cyan).
   - Subhead, two lines max: positions Dreamlytix School as a white-label management platform that puts attendance, exams, notices, and bus tracking in every parent's pocket, and notes it is serving institutions today.
   - CTA cluster:
     - Primary: **"Book a Demo"** — emerald → teal gradient button (honors the app's green accent).
@@ -73,19 +73,19 @@ Anchor: `#school-product`. Four vertical bands.
 
 Anchor target: `id="school-product-modules"`.
 
-- Header strip: small `Modules` badge + h3 *"Everything a school runs on"* + 1-line subhead noting 8 core modules.
+- Header strip: small `Modules` badge + h3 _"Everything a school runs on"_ + 1-line subhead noting 8 core modules.
 - Asymmetric 4-column grid (desktop). Each tile has a unique gradient so the bento does not read as flat.
 
-| Module | Span (desktop) | Tier | Gradient family |
-|---|---|---|---|
-| Attendance | 2×2 (large) | hero | emerald → cyan |
-| Bus Tracking | 2×2 (large) | hero | amber → orange |
-| Exams & Results | 2×1 | medium | cyan → blue |
-| Notices | 2×1 | medium | violet → blue |
-| Teachers & Staff | 1×1 | standard | teal → emerald |
-| Students & Parents | 1×1 | standard | blue → cyan |
-| Daily Tasks | 1×1 | standard | fuchsia → pink |
-| Achievements | 1×1 | standard | yellow → amber |
+| Module             | Span (desktop) | Tier     | Gradient family |
+| ------------------ | -------------- | -------- | --------------- |
+| Attendance         | 2×2 (large)    | hero     | emerald → cyan  |
+| Bus Tracking       | 2×2 (large)    | hero     | amber → orange  |
+| Exams & Results    | 2×1            | medium   | cyan → blue     |
+| Notices            | 2×1            | medium   | violet → blue   |
+| Teachers & Staff   | 1×1            | standard | teal → emerald  |
+| Students & Parents | 1×1            | standard | blue → cyan     |
+| Daily Tasks        | 1×1            | standard | fuchsia → pink  |
+| Achievements       | 1×1            | standard | yellow → amber  |
 
 - Tile anatomy (all tiles):
   - `rounded-3xl`, glass border (`bg-white/5 border border-white/10`), padding scaled by tier.
@@ -96,26 +96,26 @@ Anchor target: `id="school-product-modules"`.
     - **Attendance** — a small progress-ring SVG (animated stroke-dashoffset on view).
     - **Bus Tracking** — a stylized dashed route-line SVG with a stop pin.
   - Hover: scale 1.02, gradient glow intensifies under the tile.
-- Bottom strip text after the grid: muted, centered — *Notifications · User Management · …and more in the platform*.
+- Bottom strip text after the grid: muted, centered — _Notifications · User Management · …and more in the platform_.
 - Mobile: 1-column stack; all tiles equal height; illustrations remain in large tiles.
 
 Module copy (1-line benefit per tile):
 
-- Attendance — *"Daily attendance with instant parent notifications."*
-- Bus Tracking — *"Live bus location, route, and pickup alerts."*
-- Exams & Results — *"Schedule exams, enter marks, publish results instantly."*
-- Notices — *"Send school-wide announcements straight to the parent app."*
-- Teachers & Staff — *"Staff profiles, assignments, and attendance."*
-- Students & Parents — *"Student records linked to parent accounts."*
-- Daily Tasks — *"Homework, daily activities, and progress updates."*
-- Achievements — *"Track and celebrate student wins."*
+- Attendance — _"Daily attendance with instant parent notifications."_
+- Bus Tracking — _"Live bus location, route, and pickup alerts."_
+- Exams & Results — _"Schedule exams, enter marks, publish results instantly."_
+- Notices — _"Send school-wide announcements straight to the parent app."_
+- Teachers & Staff — _"Staff profiles, assignments, and attendance."_
+- Students & Parents — _"Student records linked to parent accounts."_
+- Daily Tasks — _"Homework, daily activities, and progress updates."_
+- Achievements — _"Track and celebrate student wins."_
 
 ### Band C — White-label callout band
 
 - Full-width strip on a `bg-gradient-mesh` backdrop (existing utility class).
 - Left column:
   - Badge: `✦ White-label`.
-  - H3: *"Every school gets their own branded app"*.
+  - H3: _"Every school gets their own branded app"_.
   - Body: logo, colors, name — Dreamlytix configures the entire app to feel like the school's own product. Parents download the school's app from Play Store / App Store.
 - Right column:
   - 3 small phone silhouettes side-by-side, tilted at slight angles, each tinted a different school accent color (e.g. emerald, indigo, rose) with a placeholder logo badge — illustrates white-label diversity.
@@ -129,7 +129,7 @@ Module copy (1-line benefit per tile):
   - `White-label Ready`
   - `99.9% Uptime`
 - Below the stats, large centered closer:
-  - H3: *"Ready to digitize your school?"*
+  - H3: _"Ready to digitize your school?"_
   - Buttons: **Book a Demo** (primary, gradient) + **Talk to Sales** (ghost) — both link to `#contact`.
 
 ### Cross-cutting (Section 1)
@@ -145,40 +145,40 @@ Anchor: `#solutions`. Position between `Implementation` and `Services`.
 ### Band A — Heading strip
 
 - Badge: `✦ Solutions`.
-- H2: *"Five focused practices, built for the next 5 years"* — **"practices"** is gradient text.
-- Subhead, 1 line: *"What we build for founders, enterprises, and institutions — from 2026 to 2030."*
+- H2: _"Five focused practices, built for the next 5 years"_ — **"practices"** is gradient text.
+- Subhead, 1 line: _"What we build for founders, enterprises, and institutions — from 2026 to 2030."_
 
 ### Band B — Asymmetric 5-card grid (2 rows)
 
 **Row 1 (hero + 1):**
 
-| Card | Span | Gradient | Pill | CTA |
-|---|---|---|---|---|
-| School Management SaaS | 8/12 | emerald → teal → cyan | — | "Explore Dreamlytix School →" → `#school-product` |
-| Custom SaaS Development | 4/12 | blue → cyan | — | — |
+| Card                    | Span | Gradient              | Pill | CTA                                               |
+| ----------------------- | ---- | --------------------- | ---- | ------------------------------------------------- |
+| School Management SaaS  | 8/12 | emerald → teal → cyan | —    | "Explore Dreamlytix School →" → `#school-product` |
+| Custom SaaS Development | 4/12 | blue → cyan           | —    | —                                                 |
 
 **Row 2 (3 equal):**
 
-| Card | Span | Gradient | Pill |
-|---|---|---|---|
-| Enterprise Web Applications | 4/12 | violet → fuchsia | — |
-| Mobile App Development | 4/12 | amber → orange | — |
-| AI Automation & Assistants | 4/12 | pink → purple | `New · 2026` |
+| Card                        | Span | Gradient         | Pill         |
+| --------------------------- | ---- | ---------------- | ------------ |
+| Enterprise Web Applications | 4/12 | violet → fuchsia | —            |
+| Mobile App Development      | 4/12 | amber → orange   | —            |
+| AI Automation & Assistants  | 4/12 | pink → purple    | `New · 2026` |
 
 Card copy (description + "Ideal for"):
 
-- **School Management SaaS** — *"End-to-end school operations — admissions, attendance, exams, notices, parent app. Live in production today as Dreamlytix School."* Ideal for: *schools, coaching centres, edtech institutions.*
-- **Custom SaaS Development** — *"Multi-tenant SaaS products built for your domain — billing, auth, admin, analytics, integrations."* Ideal for: *founders, B2B startups.*
-- **Enterprise Web Applications** — *"Internal tools, dashboards, and ERP-style platforms that scale with your operations."* Ideal for: *mid-size and enterprise teams.*
-- **Mobile App Development** — *"Native Android and iOS apps with offline-first data, push notifications, and secure auth."* Ideal for: *consumer products, internal field teams.*
-- **AI Automation & Assistants** — *"LLM-powered automations, chatbots, internal copilots, and AI-driven workflows."* Ideal for: *ops teams, customer support, content workflows.*
+- **School Management SaaS** — _"End-to-end school operations — admissions, attendance, exams, notices, parent app. Live in production today as Dreamlytix School."_ Ideal for: _schools, coaching centres, edtech institutions._
+- **Custom SaaS Development** — _"Multi-tenant SaaS products built for your domain — billing, auth, admin, analytics, integrations."_ Ideal for: _founders, B2B startups._
+- **Enterprise Web Applications** — _"Internal tools, dashboards, and ERP-style platforms that scale with your operations."_ Ideal for: _mid-size and enterprise teams._
+- **Mobile App Development** — _"Native Android and iOS apps with offline-first data, push notifications, and secure auth."_ Ideal for: _consumer products, internal field teams._
+- **AI Automation & Assistants** — _"LLM-powered automations, chatbots, internal copilots, and AI-driven workflows."_ Ideal for: _ops teams, customer support, content workflows._
 
 ### Card anatomy (uniform)
 
 - `rounded-3xl` glass tile, gradient border-glow on hover.
 - Top: gradient icon badge (Lucide icon, 40px square).
 - Middle: card name (h3-style), then 2-line description.
-- Footer: italic *Ideal for …* line in muted white.
+- Footer: italic _Ideal for …_ line in muted white.
 - Optional pill (top-right corner): used for `New · 2026` on AI Automation.
 - Optional inline CTA link: used by the hero card to anchor to `#school-product`.
 - Hover: scale 1.02 + gradient glow intensifies.
@@ -195,7 +195,7 @@ Card copy (description + "Ideal for"):
 
 A single centered, muted line in larger weight verbatim from the user's positioning statement:
 
-> *"Dreamlytix builds modern SaaS platforms, enterprise applications, mobile apps, AI-powered solutions, and education technology products that help organizations scale digitally."*
+> _"Dreamlytix builds modern SaaS platforms, enterprise applications, mobile apps, AI-powered solutions, and education technology products that help organizations scale digitally."_
 
 ### Cross-cutting (Section 2)
 
@@ -260,9 +260,9 @@ type Module = {
   name: string;
   benefit: string;
   icon: LucideIcon;
-  gradient: string;                       // tailwind gradient classes
+  gradient: string; // tailwind gradient classes
   size: "large" | "standard";
-  illustration?: "ring" | "route";         // only set on "large" tiles
+  illustration?: "ring" | "route"; // only set on "large" tiles
 };
 
 // Solutions/data.ts
