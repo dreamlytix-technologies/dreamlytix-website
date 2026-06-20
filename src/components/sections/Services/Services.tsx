@@ -121,12 +121,12 @@ export default function Services() {
           </div>
 
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white mb-5 leading-tight">
-            Everything You Need to{" "}
+            Solutions that{" "}
             <span className="bg-linear-to-r from-blue-400 via-cyan-400 to-emerald-400 bg-clip-text text-transparent">
               Scale & Succeed
             </span>
           </h2>
-          <p className="text-white/50 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
+          <p className="text-white/50 text-sm md:text-base max-w-5xl mx-auto leading-relaxed">
             A complete digital ecosystem for businesses, startups, and growing
             businesses — every module crafted to work seamlessly together.
           </p>
@@ -222,7 +222,7 @@ export default function Services() {
               >
                 {platform.label}
               </h3>
-              <p className="text-white/60 text-sm leading-relaxed mb-2 relative z-10">
+              <p className="text-white/60 text-sm leading-relaxed relative z-10">
                 {platform.description}
               </p>
 

@@ -105,9 +105,11 @@ export default function TechStack() {
           <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-6">
             Technologies we <span className="gradient-text">used</span>
           </h2>
-          <p className="text-gray-400 text-sm max-w-4xl mx-auto">
+          <p className="text-gray-400 text-sm md:text-base max-w-5xl mx-auto">
             Modern frameworks and infrastructure used to build scalable,
-            high-performance digital products.
+            high-performance digital products. Enhanced with AI-powered
+            capabilities, automation, and cloud technologies, our solutions are
+            designed to adapt, grow, and perform at scale.
           </p>
         </div>
 
@@ -155,10 +157,8 @@ export default function TechStack() {
           <div className="absolute inset-0 flex items-center justify-center">
             <div className="w-28 h-28 sm:w-36 sm:h-36 rounded-full bg-gradient-to-br from-gray-800 to-gray-900 border border-gray-700/50 flex items-center justify-center shadow-2xl shadow-blue-500/10">
               <div className="text-center">
-                <span className="text-base sm:text-xl font-bold text-white">
-                  Dream
-                </span>
-                <span className="text-base sm:text-xl font-bold gradient-text-primary">
+                <span className="text-sm font-bold text-white">Dream</span>
+                <span className="text-sm font-bold gradient-text-primary">
                   lytix
                 </span>
               </div>

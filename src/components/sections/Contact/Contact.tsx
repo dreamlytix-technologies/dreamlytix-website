@@ -83,20 +83,6 @@ const socialLinks = [
       </svg>
     ),
   },
-  {
-    label: "Twitter",
-    href: "https://x.com/hustle_with_supratim",
-    icon: (
-      <svg
-        className="w-4 h-4"
-        fill="currentColor"
-        viewBox="0 0 24 24"
-        aria-hidden="true"
-      >
-        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
-      </svg>
-    ),
-  },
 ];
 
 export default function Contact() {
@@ -185,14 +171,14 @@ export default function Contact() {
                 Get In Touch
               </span>
 
-              <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-5 leading-tight">
-                Let&apos;s build it{" "}
+              <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-2 leading-tight">
+                Let&apos;s build{" "}
                 <span className="gradient-text"> together</span>
               </h2>
 
               <p className="text-gray-500 text-[15px] leading-relaxed mb-10 max-w-md">
-                Have an idea? We&apos;d love to hear about it. Reach out and
-                let&apos;s turn your vision into reality.
+                Have an idea? Reach out and let&apos;s turn your vision into
+                reality.
               </p>
 
               {/* Contact details */}
@@ -226,7 +212,7 @@ export default function Contact() {
                       Email
                     </p>
                     <p className="text-gray-300 text-sm font-medium group-hover:text-white transition-colors">
-                      info@dreamlytix.com / founder@dreamlytix.com
+                      info@dreamlytix.com
                     </p>
                   </div>
                 </a>

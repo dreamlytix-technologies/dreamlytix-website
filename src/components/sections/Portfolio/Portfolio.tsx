@@ -57,31 +57,29 @@ const itemVariants = {
   },
 };
 
-const stageStyles: Record<
-  string,
-  { dot: string; ping: string; text: string }
-> = {
-  Live: {
-    dot: "bg-emerald-500",
-    ping: "bg-emerald-400",
-    text: "text-emerald-300",
-  },
-  Development: {
-    dot: "bg-amber-500",
-    ping: "bg-amber-400",
-    text: "text-amber-300",
-  },
-  Beta: {
-    dot: "bg-blue-500",
-    ping: "bg-blue-400",
-    text: "text-blue-300",
-  },
-  "Coming Soon": {
-    dot: "bg-purple-500",
-    ping: "bg-purple-400",
-    text: "text-purple-300",
-  },
-};
+const stageStyles: Record<string, { dot: string; ping: string; text: string }> =
+  {
+    Live: {
+      dot: "bg-emerald-500",
+      ping: "bg-emerald-400",
+      text: "text-emerald-300",
+    },
+    Development: {
+      dot: "bg-amber-500",
+      ping: "bg-amber-400",
+      text: "text-amber-300",
+    },
+    Beta: {
+      dot: "bg-blue-500",
+      ping: "bg-blue-400",
+      text: "text-blue-300",
+    },
+    "Coming Soon": {
+      dot: "bg-purple-500",
+      ping: "bg-purple-400",
+      text: "text-purple-300",
+    },
+  };
 
 function StageBadge({ stage }: { stage: string }) {
   const styles = stageStyles[stage] ?? stageStyles.Live;
@@ -136,9 +134,9 @@ const Portfolio = () => {
             transition={{ delay: 0.1 }}
             className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white tracking-tight"
           >
-            Turning Visions Into{" "}
+            Vision to{" "}
             <span className="text-transparent bg-clip-text bg-linear-to-r from-blue-400 to-cyan-300">
-              Digital Reality
+              Reality
             </span>
           </m.h2>
 
@@ -147,10 +145,10 @@ const Portfolio = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.2 }}
-            className="text-zinc-400 text-sm"
+            className="text-zinc-400 text-sm md:text-base"
           >
             Explore our featured projects. We build scalable, high-performance
-            web applications tailored to your business goals.
+            web apps tailored to your business goals.
           </m.p>
         </div>
 

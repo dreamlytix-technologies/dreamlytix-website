@@ -33,13 +33,13 @@ export default function Solutions() {
             id="solutions-heading"
             className="mt-5 text-3xl font-extrabold leading-tight text-white sm:text-4xl md:text-5xl"
           >
-            Five focused{" "}
+            Five{" "}
             <span className="bg-linear-to-r from-violet-400 via-fuchsia-400 to-blue-400 bg-clip-text text-transparent">
               practices
             </span>
             , One purpose.
           </h2>
-          <p className="mx-auto mt-4 max-w-2xl text-sm text-white/55 md:text-base">
+          <p className="mx-auto mt-4 max-w-5xl text-sm text-white/55 md:text-base">
             Building digital products, intelligent systems, and transformative
             experiences for founders, enterprises, and institutions.
           </p>

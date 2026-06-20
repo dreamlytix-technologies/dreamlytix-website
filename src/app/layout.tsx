@@ -115,15 +115,6 @@ export const metadata: Metadata = {
       },
     ],
   },
-  twitter: {
-    card: "summary_large_image",
-    title: "Dreamlytix - Website, Admin Panel & App Development India",
-    description:
-      "Custom websites, admin panels & mobile apps for businesses and institutions. Trusted by 150+ clients. You Dream, We Build.",
-    images: ["/images/og-image.png"],
-    creator: "@hustle_with_supratim",
-    site: "@hustle_with_supratim",
-  },
   robots: {
     index: true,
     follow: true,
@@ -202,7 +193,6 @@ const organizationSchema = {
   sameAs: [
     "https://github.com/dreamlytix-technologies",
     "https://www.linkedin.com/company/dreamlytix-technologies",
-    "https://x.com/hustle_with_supratim",
     "https://www.youtube.com/@hustle_with_supratim",
     "https://www.instagram.com/hustle_with_supratim",
   ],
@@ -316,7 +306,6 @@ const personSchema = {
     "https://supimione.com",
     "https://github.com/supimione",
     "https://www.linkedin.com/in/supimione",
-    "https://x.com/hustle_with_supratim",
     "https://www.youtube.com/@hustle_with_supratim",
     "https://www.instagram.com/hustle_with_supratim",
   ],

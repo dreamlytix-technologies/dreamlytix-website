@@ -131,7 +131,7 @@ export default function SchoolProduct() {
             <h3 className="mt-4 text-3xl font-extrabold text-white md:text-4xl">
               Everything a school runs on
             </h3>
-            <p className="mt-3 text-sm text-white/50">
+            <p className="mt-3 text-sm md:text-base text-white/50">
               8 core modules, all live in the admin panel and parent app.
             </p>
           </m.div>

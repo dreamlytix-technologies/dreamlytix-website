@@ -56,7 +56,7 @@ const Hero = () => {
 
             <m.p
               variants={itemVariants}
-              className="text-zinc-400 text-sm md:text-base leading-relaxed"
+              className="text-zinc-400 text-base md:text-base leading-relaxed"
             >
               We deliver innovative digital solutions including secure websites,
               scalable admin panels, and user-friendly mobile applications. We
@@ -80,7 +80,7 @@ const Hero = () => {
 
           {/* Right Column - Founder Image with Stats */}
           <m.div
-            className="relative lg:h-[650px] flex items-center justify-center p-8"
+            className="relative lg:h-[650px] hidden lg:flex items-center justify-center p-8"
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8, delay: 0.5 }}
