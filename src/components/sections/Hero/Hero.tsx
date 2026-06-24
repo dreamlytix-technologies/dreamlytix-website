@@ -38,10 +38,9 @@ const Hero = () => {
             initial="hidden"
             animate="visible"
           >
-            <m.h1
-              variants={itemVariants}
-              className="text-4xl sm:text-5xl md:text-6xl font-extrabold leading-tight text-zinc-50 tracking-tight"
-            >
+            {/* H1 renders visible at paint (no opacity animation) so it isn't
+                penalized as the LCP element; only the underline animates. */}
+            <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold leading-tight text-zinc-50 tracking-tight">
               Turning Ideas Into{" "}
               <span className="gradient-text relative pb-2 inline-block">
                 Digital Reality
@@ -52,7 +51,7 @@ const Hero = () => {
                   transition={{ duration: 0.8, delay: 1 }}
                 />
               </span>
-            </m.h1>
+            </h1>
 
             <m.p
               variants={itemVariants}
