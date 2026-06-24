@@ -42,9 +42,11 @@ export default function PrivacyPolicy() {
             <p>We may collect the following types of information:</p>
             <ul className="list-disc pl-6 space-y-2 mt-2">
               <li>
-                <strong>Contact Form Data:</strong> When you submit our contact
-                form, we collect your name, email address, phone number, and
-                message content.
+                <strong>Contact Information:</strong> When you reach out to us
+                through our contact form or by email, you share your name, email
+                address, phone number, and message content. Submitting the
+                contact form opens a pre-filled message in your own email app,
+                which you send to us directly.
               </li>
               <li>
                 <strong>Usage Data:</strong> We may automatically collect
@@ -93,9 +95,9 @@ export default function PrivacyPolicy() {
               5. Data Retention
             </h2>
             <p>
-              We retain your contact form submissions for up to 12 months to
-              follow up on inquiries. After this period, data is securely
-              deleted unless retention is required by law.
+              We retain enquiry emails you send us for up to 12 months to follow
+              up on inquiries. After this period, data is securely deleted unless
+              retention is required by law.
             </p>
           </section>
 

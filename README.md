@@ -100,7 +100,7 @@ dreamlytix-web/
 
 ### 📫 Contact
 
-For collaboration or inquiries, reach out at **info@dreamlytix.com** (placeholder).
+For collaboration or inquiries, reach out at **info@dreamlytix.com**.
 
 ---
 

@@ -4,13 +4,20 @@
   "description": "Best school management software company in India. Build secure school websites, admin panels, student management systems, and mobile apps.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#ffffff",
+  "background_color": "#030712",
   "theme_color": "#2563eb",
   "icons": [
     {
-      "src": "/images/hero-logo.png",
-      "sizes": "72x72",
-      "type": "image/png"
+      "src": "/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
     }
   ]
 }
