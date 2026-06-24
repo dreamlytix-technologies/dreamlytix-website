@@ -12,9 +12,6 @@ const Portfolio = dynamic(
 const TechStack = dynamic(
   () => import("@/components/sections/TechStack/TechStack"),
 );
-const Testimonials = dynamic(
-  () => import("@/components/sections/Testimonials/Testimonials"),
-);
 const FAQ = dynamic(() => import("@/components/sections/FAQ/FAQ"));
 const Contact = dynamic(() => import("@/components/sections/Contact/Contact"));
 
@@ -28,7 +25,6 @@ export default function Home() {
       <Services />
       <Portfolio />
       <TechStack />
-      {/* <Testimonials /> */}
       <FAQ />
       <Contact />
       <WhatsAppButton />

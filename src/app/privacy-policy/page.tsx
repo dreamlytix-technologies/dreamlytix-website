@@ -82,10 +82,9 @@ export default function PrivacyPolicy() {
             </h2>
             <p>
               Our website may use third-party services such as hosting providers
-              (Vercel), analytics tools, and email delivery services
-              (Nodemailer). These services may have access to your information
-              only to perform tasks on our behalf and are obligated not to
-              disclose or use it for any other purpose.
+              (Vercel) and analytics tools. These services may have access to
+              your information only to perform tasks on our behalf and are
+              obligated not to disclose or use it for any other purpose.
             </p>
           </section>
 

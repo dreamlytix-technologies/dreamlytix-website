@@ -15,7 +15,6 @@ import {
   Monitor,
   CreditCard,
   BarChart3,
-  ArrowRight,
   Zap,
 } from "lucide-react";
 
@@ -225,14 +224,6 @@ export default function Services() {
               <p className="text-white/60 text-sm leading-relaxed relative z-10">
                 {platform.description}
               </p>
-
-              {/* <a
-                href="#contact"
-                className={`inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-semibold text-white bg-linear-to-r ${platform.gradient} hover:shadow-lg hover:scale-105 active:scale-100 transition-all duration-300 relative z-10`}
-              >
-                Get Started
-                <ArrowRight className="w-4 h-4" />
-              </a> */}
             </div>
 
             {/* Right: Feature List */}

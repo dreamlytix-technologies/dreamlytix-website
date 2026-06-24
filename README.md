@@ -45,8 +45,6 @@ dreamlytix-web/
 │
 ├── src/
 │   ├── app/                           # Next.js 16 App Router
-│   │   ├── api/
-│   │   │   └── contact/route.ts       # Contact form (Nodemailer + rate limit)
 │   │   ├── privacy-policy/page.tsx
 │   │   ├── terms-and-conditions/page.tsx
 │   │   ├── layout.tsx                 # Root layout, metadata, JSON-LD schemas
@@ -76,7 +74,6 @@ dreamlytix-web/
 │       │   ├── Services/Services.tsx  # Website + Admin + Mobile bundle (tabs)
 │       │   ├── Portfolio/Portfolio.tsx
 │       │   ├── TechStack/TechStack.tsx
-│       │   ├── Testimonials/Testimonials.tsx
 │       │   ├── FAQ/FAQ.tsx
 │       │   └── Contact/Contact.tsx
 │       │
@@ -85,25 +82,19 @@ dreamlytix-web/
 │           ├── MotionProvider.tsx     # Framer Motion LazyMotion boundary
 │           └── WhatsAppButton.tsx
 │
-├── docs/
-│   └── superpowers/                   # Design specs & implementation plans
-│       ├── specs/                     # Feature design specs
-│       └── plans/                     # Step-by-step implementation plans
-│
 ├── .github/workflows/ci.yml           # Lint + build on push/PR to main
 ├── CLAUDE.md                          # Project guidance for AI agents
 ├── eslint.config.mjs                  # ESLint 9 (flat config)
 ├── next.config.ts                     # Security headers, image optimization
 ├── postcss.config.mjs                 # Tailwind 4 via @tailwindcss/postcss
 ├── tsconfig.json                      # Strict TS, @/* → src/* path alias
-├── package.json                       # Scripts: dev, build, start, lint
-└── .env.example                       # SMTP_EMAIL / SMTP_PASSWORD template
+└── package.json                       # Scripts: dev, build, start, lint
 ```
 
 **Path alias:** `@/*` resolves to `./src/*` (configured in `tsconfig.json`).
 
 **Section render order on the home page** (`src/app/page.tsx`):
-`Hero → Implementation → Solutions → SchoolProduct → Services → Portfolio → TechStack → FAQ → Contact`. Hero, Implementation, Solutions, SchoolProduct, and Services are statically imported; the rest use `next/dynamic` for code splitting.
+`Hero → Implementation → Solutions → SchoolProduct → Services → Portfolio → TechStack → FAQ → Contact`. Hero, Implementation, Solutions, SchoolProduct, and Services are statically imported; Portfolio, TechStack, FAQ, and Contact use `next/dynamic` for code splitting.
 
 ---
 
