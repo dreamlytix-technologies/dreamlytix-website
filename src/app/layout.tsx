@@ -105,15 +105,7 @@ export const metadata: Metadata = {
     title: "Dreamlytix - Custom Websites, Admin Panels & Mobile Apps | India",
     description:
       "India's trusted software development company. We build custom websites, powerful admin panels, and mobile apps for businesses & institutions. 150+ happy clients with 99.9% uptime.",
-    images: [
-      {
-        url: "/images/og-image.png",
-        width: 1200,
-        height: 630,
-        alt: "Dreamlytix - Software Development Company India",
-        type: "image/png",
-      },
-    ],
+    // og:image is generated dynamically by src/app/opengraph-image.tsx
   },
   robots: {
     index: true,
@@ -228,7 +220,7 @@ const localBusinessSchema = {
   telephone: "+91-9933606242",
   email: "info@dreamlytix.com",
   hasMap:
-    "https://maps.google.com/?q=Dreamlytix+Gangin+Murshidabad+West+Bengal+742149",
+    "https://maps.google.com/?q=Dreamlytix+Gangin+Murshidabad+West+Bengal+742223",
   address: {
     "@type": "PostalAddress",
     streetAddress: "Gangin",
@@ -239,8 +231,8 @@ const localBusinessSchema = {
   },
   geo: {
     "@type": "GeoCoordinates",
-    latitude: 24.526958267711123,
-    longitude: 88.05736336257297,
+    latitude: 24.1756,
+    longitude: 88.2667,
   },
   openingHoursSpecification: [
     {
@@ -257,13 +249,6 @@ const localBusinessSchema = {
     },
   ],
   priceRange: "$$",
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "5",
-    reviewCount: "50",
-    bestRating: "5",
-    worstRating: "1",
-  },
   areaServed: {
     "@type": "Country",
     name: "India",
@@ -380,7 +365,7 @@ const webPageSchema = {
   inLanguage: "en-IN",
   primaryImageOfPage: {
     "@type": "ImageObject",
-    url: `${siteUrl}/images/og-image.png`,
+    url: `${siteUrl}/opengraph-image`,
   },
 };
 
@@ -517,13 +502,6 @@ const softwareAppSchema = {
     price: "0",
     priceCurrency: "INR",
     description: "Free demo available",
-  },
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "5",
-    reviewCount: "50",
-    bestRating: "5",
-    worstRating: "1",
   },
   description:
     "Cloud-based school management platform with attendance tracking, exam management, notices, bus tracking, and a white-label parent app — built for schools and institutions in India.",

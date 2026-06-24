@@ -8,12 +8,16 @@ import { Phone, Mail, Send, ArrowRight } from "lucide-react";
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const PHONE_RE = /^[\d\s+\-()]+$/;
 
+type Status = "idle" | "submitted";
+
 type FieldErrors = {
   name?: string;
   email?: string;
   phone?: string;
   message?: string;
 };
+
+const CONTACT_EMAIL = "info@dreamlytix.com";
 
 function validateForm(data: {
   name: string;
@@ -91,6 +95,7 @@ export default function Contact() {
     message: "",
   });
   const [fieldErrors, setFieldErrors] = useState<FieldErrors>({});
+  const [status, setStatus] = useState<Status>("idle");
   const currentYear = new Date().getFullYear();
 
   const handleChange = (
@@ -111,7 +116,26 @@ export default function Contact() {
       return;
     }
     setFieldErrors({});
-    // TODO: wire up form submission to a backend (no sending is configured yet).
+
+    const subject = `New enquiry from ${formData.name}`;
+    const body = [
+      `Name: ${formData.name}`,
+      `Email: ${formData.email}`,
+      `Phone: ${formData.phone}`,
+      "",
+      "Message:",
+      formData.message,
+    ].join("\n");
+
+    window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
+      subject,
+    )}&body=${encodeURIComponent(body)}`;
+    setStatus("submitted");
+  };
+
+  const resetForm = () => {
+    setFormData({ name: "", email: "", phone: "", message: "" });
+    setStatus("idle");
   };
 
   return (
@@ -216,18 +240,50 @@ export default function Contact() {
 
             {/* RIGHT — Form */}
             <div className="rounded-2xl bg-gray-900/50 border border-gray-800/80 backdrop-blur-sm p-7 sm:p-8">
-              <h3 className="text-lg font-bold text-white mb-1">
-                Send a message
-              </h3>
-              <p className="text-xs text-gray-500 mb-6">
-                We&apos;ll respond within 24 hours.
-              </p>
+              {status === "submitted" ? (
+                <div className="flex flex-col items-center justify-center py-12 text-center">
+                  <div className="w-14 h-14 rounded-full bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center mb-5">
+                    <Mail className="w-7 h-7 text-emerald-400" />
+                  </div>
+                  <h3 className="text-xl font-bold text-white mb-2">
+                    Almost there!
+                  </h3>
+                  <p className="text-gray-500 text-sm mb-1">
+                    Your email app should have opened with your message
+                    pre-filled — just hit send and we&apos;ll get back to you
+                    within 24 hours.
+                  </p>
+                  <p className="text-gray-600 text-xs mb-6">
+                    Nothing opened? Email us directly at{" "}
+                    <a
+                      href={`mailto:${CONTACT_EMAIL}`}
+                      className="text-blue-400 hover:text-blue-300"
+                    >
+                      {CONTACT_EMAIL}
+                    </a>
+                    .
+                  </p>
+                  <button
+                    onClick={resetForm}
+                    className="px-6 py-2.5 bg-white text-gray-900 rounded-full text-sm font-semibold hover:bg-gray-100 transition-colors"
+                  >
+                    Send Another
+                  </button>
+                </div>
+              ) : (
+                <>
+                  <h3 className="text-lg font-bold text-white mb-1">
+                    Send a message
+                  </h3>
+                  <p className="text-xs text-gray-500 mb-6">
+                    We&apos;ll respond within 24 hours.
+                  </p>
 
-              <form
-                className="space-y-4"
-                onSubmit={handleSubmit}
-                aria-label="Contact form"
-              >
+                  <form
+                    className="space-y-4"
+                    onSubmit={handleSubmit}
+                    aria-label="Contact form"
+                  >
                 <div>
                   <input
                     id="contact-name"
@@ -363,7 +419,9 @@ export default function Contact() {
                   Send Message
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </button>
-              </form>
+                  </form>
+                </>
+              )}
             </div>
           </div>
         </div>
