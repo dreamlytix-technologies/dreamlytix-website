@@ -143,7 +143,7 @@ export default function Contact() {
           phone: formData.phone,
           message: formData.message,
           subject: `New enquiry from ${formData.name}`,
-          from_name: "Dreamlytix Website",
+          from_name: "Dreamlytix Technologies",
         }),
       });
       const data = await res.json();
@@ -307,169 +307,169 @@ export default function Contact() {
                     onSubmit={handleSubmit}
                     aria-label="Contact form"
                   >
-                {/* Honeypot — visually hidden, off-screen, skipped by keyboard
+                    {/* Honeypot — visually hidden, off-screen, skipped by keyboard
                     and screen readers; only bots tend to fill it. */}
-                <input
-                  ref={honeypotRef}
-                  type="text"
-                  name="botcheck"
-                  tabIndex={-1}
-                  autoComplete="off"
-                  aria-hidden="true"
-                  className="absolute left-[-9999px] top-0 h-0 w-0 opacity-0"
-                />
-
-                {status === "error" && (
-                  <p
-                    role="alert"
-                    className="rounded-xl border border-red-500/30 bg-red-500/5 px-4 py-3 text-sm text-red-400"
-                  >
-                    Something went wrong. Please try again or email us at{" "}
-                    <a
-                      href={`mailto:${CONTACT_EMAIL}`}
-                      className="underline hover:text-red-300"
-                    >
-                      {CONTACT_EMAIL}
-                    </a>
-                    .
-                  </p>
-                )}
-                <div>
-                  <input
-                    id="contact-name"
-                    type="text"
-                    name="name"
-                    value={formData.name}
-                    onChange={handleChange}
-                    required
-                    maxLength={100}
-                    autoComplete="name"
-                    className={`w-full px-4 py-3 rounded-xl border text-white text-sm placeholder-gray-600 bg-gray-800/50 focus:outline-none focus:ring-2 focus:ring-blue-500/50 focus:border-blue-500/50 transition-all ${
-                      fieldErrors.name
-                        ? "border-red-500/50 bg-red-500/5"
-                        : "border-gray-800"
-                    }`}
-                    placeholder="Your name"
-                    aria-invalid={!!fieldErrors.name}
-                    aria-describedby={
-                      fieldErrors.name ? "name-error" : undefined
-                    }
-                  />
-                  {fieldErrors.name && (
-                    <p
-                      id="name-error"
-                      role="alert"
-                      className="text-red-400 text-xs mt-1"
-                    >
-                      {fieldErrors.name}
-                    </p>
-                  )}
-                </div>
-
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  <div>
                     <input
-                      id="contact-email"
-                      type="email"
-                      name="email"
-                      value={formData.email}
-                      onChange={handleChange}
-                      required
-                      maxLength={254}
-                      autoComplete="email"
-                      className={`w-full px-4 py-3 rounded-xl border text-white text-sm placeholder-gray-600 bg-gray-800/50 focus:outline-none focus:ring-2 focus:ring-blue-500/50 focus:border-blue-500/50 transition-all ${
-                        fieldErrors.email
-                          ? "border-red-500/50 bg-red-500/5"
-                          : "border-gray-800"
-                      }`}
-                      placeholder="Email address"
-                      aria-invalid={!!fieldErrors.email}
-                      aria-describedby={
-                        fieldErrors.email ? "email-error" : undefined
-                      }
+                      ref={honeypotRef}
+                      type="text"
+                      name="botcheck"
+                      tabIndex={-1}
+                      autoComplete="off"
+                      aria-hidden="true"
+                      className="absolute left-[-9999px] top-0 h-0 w-0 opacity-0"
                     />
-                    {fieldErrors.email && (
+
+                    {status === "error" && (
                       <p
-                        id="email-error"
                         role="alert"
-                        className="text-red-400 text-xs mt-1"
+                        className="rounded-xl border border-red-500/30 bg-red-500/5 px-4 py-3 text-sm text-red-400"
                       >
-                        {fieldErrors.email}
+                        Something went wrong. Please try again or email us at{" "}
+                        <a
+                          href={`mailto:${CONTACT_EMAIL}`}
+                          className="underline hover:text-red-300"
+                        >
+                          {CONTACT_EMAIL}
+                        </a>
+                        .
                       </p>
                     )}
-                  </div>
-                  <div>
-                    <input
-                      id="contact-phone"
-                      type="tel"
-                      name="phone"
-                      value={formData.phone}
-                      onChange={handleChange}
-                      required
-                      maxLength={20}
-                      autoComplete="tel"
-                      className={`w-full px-4 py-3 rounded-xl border text-white text-sm placeholder-gray-600 bg-gray-800/50 focus:outline-none focus:ring-2 focus:ring-blue-500/50 focus:border-blue-500/50 transition-all ${
-                        fieldErrors.phone
-                          ? "border-red-500/50 bg-red-500/5"
-                          : "border-gray-800"
-                      }`}
-                      placeholder="Phone number"
-                      aria-invalid={!!fieldErrors.phone}
-                      aria-describedby={
-                        fieldErrors.phone ? "phone-error" : undefined
-                      }
-                    />
-                    {fieldErrors.phone && (
-                      <p
-                        id="phone-error"
-                        role="alert"
-                        className="text-red-400 text-xs mt-1"
-                      >
-                        {fieldErrors.phone}
-                      </p>
-                    )}
-                  </div>
-                </div>
+                    <div>
+                      <input
+                        id="contact-name"
+                        type="text"
+                        name="name"
+                        value={formData.name}
+                        onChange={handleChange}
+                        required
+                        maxLength={100}
+                        autoComplete="name"
+                        className={`w-full px-4 py-3 rounded-xl border text-white text-sm placeholder-gray-600 bg-gray-800/50 focus:outline-none focus:ring-2 focus:ring-blue-500/50 focus:border-blue-500/50 transition-all ${
+                          fieldErrors.name
+                            ? "border-red-500/50 bg-red-500/5"
+                            : "border-gray-800"
+                        }`}
+                        placeholder="Your name"
+                        aria-invalid={!!fieldErrors.name}
+                        aria-describedby={
+                          fieldErrors.name ? "name-error" : undefined
+                        }
+                      />
+                      {fieldErrors.name && (
+                        <p
+                          id="name-error"
+                          role="alert"
+                          className="text-red-400 text-xs mt-1"
+                        >
+                          {fieldErrors.name}
+                        </p>
+                      )}
+                    </div>
 
-                <div>
-                  <textarea
-                    id="contact-message"
-                    name="message"
-                    value={formData.message}
-                    onChange={handleChange}
-                    required
-                    maxLength={5000}
-                    rows={3}
-                    className={`w-full px-4 py-3 rounded-xl border text-white text-sm placeholder-gray-600 bg-gray-800/50 focus:outline-none focus:ring-2 focus:ring-blue-500/50 focus:border-blue-500/50 resize-none transition-all ${
-                      fieldErrors.message
-                        ? "border-red-500/50 bg-red-500/5"
-                        : "border-gray-800"
-                    }`}
-                    placeholder="Tell us about your project..."
-                    aria-invalid={!!fieldErrors.message}
-                    aria-describedby={
-                      fieldErrors.message ? "message-error" : undefined
-                    }
-                  />
-                  {fieldErrors.message && (
-                    <p
-                      id="message-error"
-                      role="alert"
-                      className="text-red-400 text-xs mt-1"
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                      <div>
+                        <input
+                          id="contact-email"
+                          type="email"
+                          name="email"
+                          value={formData.email}
+                          onChange={handleChange}
+                          required
+                          maxLength={254}
+                          autoComplete="email"
+                          className={`w-full px-4 py-3 rounded-xl border text-white text-sm placeholder-gray-600 bg-gray-800/50 focus:outline-none focus:ring-2 focus:ring-blue-500/50 focus:border-blue-500/50 transition-all ${
+                            fieldErrors.email
+                              ? "border-red-500/50 bg-red-500/5"
+                              : "border-gray-800"
+                          }`}
+                          placeholder="Email address"
+                          aria-invalid={!!fieldErrors.email}
+                          aria-describedby={
+                            fieldErrors.email ? "email-error" : undefined
+                          }
+                        />
+                        {fieldErrors.email && (
+                          <p
+                            id="email-error"
+                            role="alert"
+                            className="text-red-400 text-xs mt-1"
+                          >
+                            {fieldErrors.email}
+                          </p>
+                        )}
+                      </div>
+                      <div>
+                        <input
+                          id="contact-phone"
+                          type="tel"
+                          name="phone"
+                          value={formData.phone}
+                          onChange={handleChange}
+                          required
+                          maxLength={20}
+                          autoComplete="tel"
+                          className={`w-full px-4 py-3 rounded-xl border text-white text-sm placeholder-gray-600 bg-gray-800/50 focus:outline-none focus:ring-2 focus:ring-blue-500/50 focus:border-blue-500/50 transition-all ${
+                            fieldErrors.phone
+                              ? "border-red-500/50 bg-red-500/5"
+                              : "border-gray-800"
+                          }`}
+                          placeholder="Phone number"
+                          aria-invalid={!!fieldErrors.phone}
+                          aria-describedby={
+                            fieldErrors.phone ? "phone-error" : undefined
+                          }
+                        />
+                        {fieldErrors.phone && (
+                          <p
+                            id="phone-error"
+                            role="alert"
+                            className="text-red-400 text-xs mt-1"
+                          >
+                            {fieldErrors.phone}
+                          </p>
+                        )}
+                      </div>
+                    </div>
+
+                    <div>
+                      <textarea
+                        id="contact-message"
+                        name="message"
+                        value={formData.message}
+                        onChange={handleChange}
+                        required
+                        maxLength={5000}
+                        rows={3}
+                        className={`w-full px-4 py-3 rounded-xl border text-white text-sm placeholder-gray-600 bg-gray-800/50 focus:outline-none focus:ring-2 focus:ring-blue-500/50 focus:border-blue-500/50 resize-none transition-all ${
+                          fieldErrors.message
+                            ? "border-red-500/50 bg-red-500/5"
+                            : "border-gray-800"
+                        }`}
+                        placeholder="Tell us about your project..."
+                        aria-invalid={!!fieldErrors.message}
+                        aria-describedby={
+                          fieldErrors.message ? "message-error" : undefined
+                        }
+                      />
+                      {fieldErrors.message && (
+                        <p
+                          id="message-error"
+                          role="alert"
+                          className="text-red-400 text-xs mt-1"
+                        >
+                          {fieldErrors.message}
+                        </p>
+                      )}
+                    </div>
+
+                    <button
+                      type="submit"
+                      disabled={status === "submitting"}
+                      className="group w-full flex items-center justify-center cursor-pointer gap-2 px-6 py-3.5 bg-white text-gray-900 text-sm font-semibold rounded-xl transition-all duration-300 hover:bg-gray-100 hover:shadow-xl hover:shadow-white/5 active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-60"
                     >
-                      {fieldErrors.message}
-                    </p>
-                  )}
-                </div>
-
-                <button
-                  type="submit"
-                  disabled={status === "submitting"}
-                  className="group w-full flex items-center justify-center cursor-pointer gap-2 px-6 py-3.5 bg-white text-gray-900 text-sm font-semibold rounded-xl transition-all duration-300 hover:bg-gray-100 hover:shadow-xl hover:shadow-white/5 active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-60"
-                >
-                  {status === "submitting" ? "Sending..." : "Send Message"}
-                  <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-                </button>
+                      {status === "submitting" ? "Sending..." : "Send Message"}
+                      <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                    </button>
                   </form>
                 </>
               )}
