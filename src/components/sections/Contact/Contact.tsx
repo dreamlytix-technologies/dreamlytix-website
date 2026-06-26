@@ -1,6 +1,6 @@
 "use client";
 
-import { ChangeEvent, FormEvent, useState } from "react";
+import { ChangeEvent, FormEvent, useRef, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { Phone, Mail, Send, ArrowRight } from "lucide-react";
@@ -8,7 +8,7 @@ import { Phone, Mail, Send, ArrowRight } from "lucide-react";
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const PHONE_RE = /^[\d\s+\-()]+$/;
 
-type Status = "idle" | "submitted";
+type Status = "idle" | "submitting" | "submitted" | "error";
 
 type FieldErrors = {
   name?: string;
@@ -18,6 +18,8 @@ type FieldErrors = {
 };
 
 const CONTACT_EMAIL = "info@dreamlytix.com";
+const WEB3FORMS_ENDPOINT = "https://api.web3forms.com/submit";
+const ACCESS_KEY = process.env.NEXT_PUBLIC_WEB3FORMS_KEY;
 
 function validateForm(data: {
   name: string;
@@ -96,6 +98,7 @@ export default function Contact() {
   });
   const [fieldErrors, setFieldErrors] = useState<FieldErrors>({});
   const [status, setStatus] = useState<Status>("idle");
+  const honeypotRef = useRef<HTMLInputElement>(null);
   const currentYear = new Date().getFullYear();
 
   const handleChange = (
@@ -108,7 +111,7 @@ export default function Contact() {
     }
   };
 
-  const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
+  const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const errors = validateForm(formData);
     if (Object.keys(errors).length > 0) {
@@ -117,20 +120,41 @@ export default function Contact() {
     }
     setFieldErrors({});
 
-    const subject = `New enquiry from ${formData.name}`;
-    const body = [
-      `Name: ${formData.name}`,
-      `Email: ${formData.email}`,
-      `Phone: ${formData.phone}`,
-      "",
-      "Message:",
-      formData.message,
-    ].join("\n");
+    // Honeypot: real users never fill this hidden field. If it has a value,
+    // it's a bot — silently feign success without contacting Web3Forms.
+    if (honeypotRef.current?.value) {
+      setStatus("submitted");
+      return;
+    }
 
-    window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
-      subject,
-    )}&body=${encodeURIComponent(body)}`;
-    setStatus("submitted");
+    setStatus("submitting");
+
+    try {
+      const res = await fetch(WEB3FORMS_ENDPOINT, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          access_key: ACCESS_KEY,
+          name: formData.name,
+          email: formData.email,
+          phone: formData.phone,
+          message: formData.message,
+          subject: `New enquiry from ${formData.name}`,
+          from_name: "Dreamlytix Website",
+        }),
+      });
+      const data = await res.json();
+      if (res.ok && data.success) {
+        setStatus("submitted");
+      } else {
+        setStatus("error");
+      }
+    } catch {
+      setStatus("error");
+    }
   };
 
   const resetForm = () => {
@@ -246,15 +270,14 @@ export default function Contact() {
                     <Mail className="w-7 h-7 text-emerald-400" />
                   </div>
                   <h3 className="text-xl font-bold text-white mb-2">
-                    Almost there!
+                    Message sent!
                   </h3>
                   <p className="text-gray-500 text-sm mb-1">
-                    Your email app should have opened with your message
-                    pre-filled — just hit send and we&apos;ll get back to you
-                    within 24 hours.
+                    Thanks for reaching out — we&apos;ve received your message
+                    and will get back to you within 24 hours.
                   </p>
                   <p className="text-gray-600 text-xs mb-6">
-                    Nothing opened? Email us directly at{" "}
+                    Prefer email? Reach us directly at{" "}
                     <a
                       href={`mailto:${CONTACT_EMAIL}`}
                       className="text-blue-400 hover:text-blue-300"
@@ -284,6 +307,33 @@ export default function Contact() {
                     onSubmit={handleSubmit}
                     aria-label="Contact form"
                   >
+                {/* Honeypot — visually hidden, off-screen, skipped by keyboard
+                    and screen readers; only bots tend to fill it. */}
+                <input
+                  ref={honeypotRef}
+                  type="text"
+                  name="botcheck"
+                  tabIndex={-1}
+                  autoComplete="off"
+                  aria-hidden="true"
+                  className="absolute left-[-9999px] top-0 h-0 w-0 opacity-0"
+                />
+
+                {status === "error" && (
+                  <p
+                    role="alert"
+                    className="rounded-xl border border-red-500/30 bg-red-500/5 px-4 py-3 text-sm text-red-400"
+                  >
+                    Something went wrong. Please try again or email us at{" "}
+                    <a
+                      href={`mailto:${CONTACT_EMAIL}`}
+                      className="underline hover:text-red-300"
+                    >
+                      {CONTACT_EMAIL}
+                    </a>
+                    .
+                  </p>
+                )}
                 <div>
                   <input
                     id="contact-name"
@@ -414,9 +464,10 @@ export default function Contact() {
 
                 <button
                   type="submit"
-                  className="group w-full flex items-center justify-center cursor-pointer gap-2 px-6 py-3.5 bg-white text-gray-900 text-sm font-semibold rounded-xl transition-all duration-300 hover:bg-gray-100 hover:shadow-xl hover:shadow-white/5 active:scale-[0.99]"
+                  disabled={status === "submitting"}
+                  className="group w-full flex items-center justify-center cursor-pointer gap-2 px-6 py-3.5 bg-white text-gray-900 text-sm font-semibold rounded-xl transition-all duration-300 hover:bg-gray-100 hover:shadow-xl hover:shadow-white/5 active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-60"
                 >
-                  Send Message
+                  {status === "submitting" ? "Sending..." : "Send Message"}
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </button>
                   </form>
