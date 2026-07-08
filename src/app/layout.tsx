@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Space_Grotesk } from "next/font/google";
 import Script from "next/script";
+import { Analytics } from "@vercel/analytics/next";
 
 import Header from "@/components/layout/Header";
 import MotionProvider from "@/components/ui/MotionProvider";
@@ -630,6 +631,9 @@ export default function RootLayout({
             {children}
           </main>
         </MotionProvider>
+
+        {/* Vercel Analytics */}
+        <Analytics />
 
         {/* Google Analytics (gtag.js) */}
         <Script
