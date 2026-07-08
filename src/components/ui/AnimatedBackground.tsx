@@ -7,16 +7,24 @@ interface AnimatedBackgroundProps {
   readonly className?: string;
 }
 
+// Cryptographically secure random float in [0, 1) using the Web Crypto API
+// (available in browsers and Node 20+ via globalThis.crypto).
+function secureRandom(): number {
+  const array = new Uint32Array(1);
+  globalThis.crypto.getRandomValues(array);
+  return array[0] / 2 ** 32;
+}
+
 export default function AnimatedBackground({ variant = "mesh", className = "" }: AnimatedBackgroundProps) {
   // Use lazy initialization to generate particles only once on mount
   const [particles] = useState<Array<{ id: number; style: CSSProperties }>>(() =>
     Array.from({ length: 20 }).map((_, i) => ({
       id: i,
       style: {
-        left: `${Math.random() * 100}%`,
-        top: `${Math.random() * 100}%`,
-        animationDelay: `${Math.random() * 5}s`,
-        animationDuration: `${5 + Math.random() * 10}s`,
+        left: `${secureRandom() * 100}%`,
+        top: `${secureRandom() * 100}%`,
+        animationDelay: `${secureRandom() * 5}s`,
+        animationDuration: `${5 + secureRandom() * 10}s`,
       },
     })),
   );
