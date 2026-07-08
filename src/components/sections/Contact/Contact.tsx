@@ -5,7 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Phone, Mail, Send, ArrowRight } from "lucide-react";
 
-const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+const EMAIL_RE = /^[^\s@]+@[^\s@.]+\.[^\s@]+$/;
 const PHONE_RE = /^[\d\s+\-()]+$/;
 
 type Status = "idle" | "submitting" | "submitted" | "error";
@@ -283,8 +283,7 @@ export default function Contact() {
                       className="text-blue-400 hover:text-blue-300"
                     >
                       {CONTACT_EMAIL}
-                    </a>
-                    .
+                    </a>.
                   </p>
                   <button
                     onClick={resetForm}
@@ -330,8 +329,7 @@ export default function Contact() {
                           className="underline hover:text-red-300"
                         >
                           {CONTACT_EMAIL}
-                        </a>
-                        .
+                        </a>.
                       </p>
                     )}
                     <div>

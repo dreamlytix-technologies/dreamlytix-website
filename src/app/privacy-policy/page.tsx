@@ -145,8 +145,7 @@ export default function PrivacyPolicy() {
                 className="text-blue-600 hover:underline"
               >
                 +91 99336 06242
-              </a>
-              .
+              </a>.
             </p>
           </section>
         </div>
