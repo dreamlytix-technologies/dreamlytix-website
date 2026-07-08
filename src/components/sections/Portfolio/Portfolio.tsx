@@ -124,7 +124,7 @@ const Portfolio = () => {
             className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm font-medium text-blue-400 mb-2"
           >
             <span className="w-2 h-2 rounded-full bg-blue-500 animate-pulse" />
-            Our Portfolio
+            <span>Our Portfolio</span>
           </m.div>
 
           <m.h2
