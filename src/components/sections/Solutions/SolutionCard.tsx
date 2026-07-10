@@ -5,8 +5,8 @@ import { ArrowRight } from "lucide-react";
 import type { Solution } from "./data";
 
 type SolutionCardProps = {
-  solution: Solution;
-  index: number;
+  readonly solution: Solution;
+  readonly index: number;
 };
 
 export default function SolutionCard({ solution, index }: SolutionCardProps) {

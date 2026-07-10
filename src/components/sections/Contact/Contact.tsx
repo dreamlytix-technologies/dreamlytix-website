@@ -284,7 +284,7 @@ export default function Contact() {
                     >
                       {CONTACT_EMAIL}
                     </a>
-                    .
+                    {"."}
                   </p>
                   <button
                     onClick={resetForm}

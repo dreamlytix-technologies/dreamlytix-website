@@ -3,8 +3,8 @@
 import Image from "next/image";
 
 type PhoneFrameProps = {
-  src: string;
-  alt: string;
+  readonly src: string;
+  readonly alt: string;
 };
 
 export default function PhoneFrame({ src, alt }: PhoneFrameProps) {

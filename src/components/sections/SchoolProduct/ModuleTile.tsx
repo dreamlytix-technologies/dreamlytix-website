@@ -4,8 +4,8 @@ import { m } from "framer-motion";
 import type { Module } from "./data";
 
 type ModuleTileProps = {
-  module: Module;
-  index: number;
+  readonly module: Module;
+  readonly index: number;
 };
 
 const sizeClasses: Record<Module["size"], string> = {
