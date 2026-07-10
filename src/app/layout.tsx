@@ -7,7 +7,7 @@ import Header from "@/components/layout/Header";
 import MotionProvider from "@/components/ui/MotionProvider";
 import "./globals.css";
 
-const GA_MEASUREMENT_ID = "G-MW6G4BND49";
+const GA_MEASUREMENT_ID = process.env.VITE_GA_MEASUREMENT_ID || "";
 
 const spaceGrotesk = Space_Grotesk({
   variable: "--font-space-grotesk",

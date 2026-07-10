@@ -283,7 +283,8 @@ export default function Contact() {
                       className="text-blue-400 hover:text-blue-300"
                     >
                       {CONTACT_EMAIL}
-                    </a>.
+                    </a>
+                    .
                   </p>
                   <button
                     onClick={resetForm}
@@ -329,7 +330,8 @@ export default function Contact() {
                           className="underline hover:text-red-300"
                         >
                           {CONTACT_EMAIL}
-                        </a>.
+                        </a>
+                        .
                       </p>
                     )}
                     <div>
