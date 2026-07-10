@@ -331,7 +331,7 @@ export default function Contact() {
                         >
                           {CONTACT_EMAIL}
                         </a>
-                        .
+                        {"."}
                       </p>
                     )}
                     <div>
