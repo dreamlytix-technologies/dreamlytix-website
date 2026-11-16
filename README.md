@@ -82,7 +82,6 @@ dreamlytix-web/
 │           ├── MotionProvider.tsx     # Framer Motion LazyMotion boundary
 │           └── WhatsAppButton.tsx
 │
-├── .github/workflows/ci.yml           # Lint + build on push/PR to main
 ├── CLAUDE.md                          # Project guidance for AI agents
 ├── eslint.config.mjs                  # ESLint 9 (flat config)
 ├── next.config.ts                     # Security headers, image optimization
