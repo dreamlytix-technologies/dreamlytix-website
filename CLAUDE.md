@@ -11,7 +11,7 @@ npm run start        # Start production server
 npm run lint         # Run ESLint (flat config, ESLint 9 — invokes `eslint` directly, not `next lint`)
 ```
 
-CI (`.github/workflows/ci.yml`) runs `npm run lint` then `npx next build` on Node.js 20, triggered on push/PR to `main`.
+There is no GitHub Actions CI. Railway builds and deploys `main` automatically, so run `npm run lint` and `npm run build` locally before merging.
 
 ## Architecture
 
@@ -55,5 +55,5 @@ Comprehensive security headers (CSP, HSTS, X-Frame-Options, etc.) are configured
 
 ## Git Conventions
 
-- Branch: `main` is the integration branch — CI builds/lints run on push and PR to `main`.
+- Branch: `main` is the integration branch, and Railway auto-deploys every push to it.
 - Commit messages follow conventional commits format: `feat:`, `fix:`, `chore:`, `refactor:`
