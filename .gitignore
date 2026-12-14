@@ -44,3 +44,7 @@ next-env.d.ts
 
 # superpowers
 /docs/superpowers/
+
+# Documentation stays on the local machine
+/docs/
+/myDocs/
