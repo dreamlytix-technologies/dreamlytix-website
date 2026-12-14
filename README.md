@@ -97,6 +97,19 @@ dreamlytix-web/
 
 ---
 
+### ⚙️ Environment variables
+
+No `.env` file is committed. Create `.env.local` for local work and set the same names in
+Railway for the deployed site. Both are optional — the site builds and runs without them.
+
+| Variable | Purpose |
+|----------|---------|
+| `NEXT_PUBLIC_WEB3FORMS_KEY` | Web3Forms access key for the contact form. The form reports it is unavailable when unset. |
+| `VITE_GA_MEASUREMENT_ID` | Google Analytics 4 measurement ID (`G-…`). Read server-side in `layout.tsx`; analytics is skipped when unset. |
+
+Adding a script, font, image host or API means allowing it in the
+Content-Security-Policy in `next.config.ts`, or the browser will block it.
+
 ### 📫 Contact
 
 For collaboration or inquiries, reach out at **info@dreamlytix.com**.
