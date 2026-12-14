@@ -11,7 +11,7 @@ npm run start        # Start production server
 npm run lint         # Run ESLint (flat config, ESLint 9 — invokes `eslint` directly, not `next lint`)
 ```
 
-There is no GitHub Actions CI. Railway builds and deploys `main` automatically, so run `npm run lint` and `npm run build` locally before merging.
+GitHub Actions (`.github/workflows/ci.yml`) runs lint, `tsc --noEmit` and the build on every pull request and push to `main`. Railway builds and deploys `main` automatically, so a red CI run means a broken deploy — fix it before merging.
 
 ## Architecture
 
